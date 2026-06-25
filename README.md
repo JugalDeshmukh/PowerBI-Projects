@@ -26,4 +26,4 @@ The goal of this repository is to demonstrate practical Business Intelligence sk
 
 Data Collection → Data Cleaning → Data Modeling → Visualization → Insights
 
-These projects reflect real-w
+The projects reflect various interactive Power BI dashboards using DAX, Power Query and SQL.
