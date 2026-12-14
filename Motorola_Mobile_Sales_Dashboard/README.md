@@ -83,7 +83,7 @@ GitHub Project Structuring
 
 Jugal Deshmukh
 
-LinkedIn: https://www.linkedin.com/in/jugaldeshmukh
+LinkedIn: www.linkedin.com/in/jugaldeshmukhdataanalyst-powerbi-msfabric
 
 GitHub: https://github.com/JugalDeshmukh
 
